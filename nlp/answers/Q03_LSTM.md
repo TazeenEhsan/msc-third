@@ -1,10 +1,24 @@
 # Question 3 — LSTM for Long Customer Reviews
 
-**Given:** $c_{t-1} = 0.5,\; f_t = 0.8,\; i_t = 0.6,\; g_t = 0.4,\; o_t = 0.7$
+## Question
+
+An e-commerce company receives lengthy customer reviews. Some important information appears at the beginning of a review but is needed to understand its final meaning. A simple RNN may struggle to preserve this information.
+
+An LSTM model produces the following values for one time step:
+
+- Previous Cell State $c_{t-1} = 0.5$
+- Forget Gate $f_t = 0.8$
+- Input Gate $i_t = 0.6$
+- Candidate Value $g_t = 0.4$
+- Output Gate $o_t = 0.7$
+
+Use: $\quad c_t = f_t\,c_{t-1} + i_t\,g_t \qquad h_t = o_t \tanh(c_t)$
 
 ---
 
-## a) LSTM architecture and its gates
+## a) Explain the architecture of LSTM and describe the functions of Forget Gate, Input Gate and Output Gate.
+
+**Answer:**
 
 An **LSTM (Long Short-Term Memory)** is an RNN cell designed to solve the vanishing gradient problem. It has two states:
 - **Cell state $c_t$**: long-term memory, a "conveyor belt" that carries information across many steps and is changed only by **additive** updates.
@@ -33,7 +47,9 @@ $$
 
 ---
 
-## b) Calculation
+## b) Calculate the new Cell State $c_t$ and Hidden State $h_t$ using the given values. Briefly explain how the Forget Gate, Input Gate and Output Gate control the memory and output of an LSTM.
+
+**Answer:**
 
 **New cell state:**
 
@@ -55,7 +71,9 @@ Because $c_t$ is updated by **addition** (not by repeated multiplication as in a
 
 ---
 
-## c) Simple RNN vs LSTM vs GRU, and a recommendation
+## c) Differentiate between Simple RNN, LSTM and GRU. Recommend a suitable architecture for classifying lengthy customer reviews and justify your answer.
+
+**Answer:**
 
 | Feature | Simple RNN | LSTM | GRU |
 |---|---|---|---|

@@ -1,14 +1,22 @@
 # Question 4 — Forward Propagation in a Two-Layer Network
 
-**Given:**
+## Question
 
-$$x = \begin{bmatrix}1\\2\end{bmatrix},\quad
-W_1 = \begin{bmatrix}0.5 & -1\\ 1 & 0.5\end{bmatrix},\; b_1 = \begin{bmatrix}0\\0.5\end{bmatrix},\quad
-W_2 = \begin{bmatrix}0.2 & -0.4\\ 0.1 & 0.3\end{bmatrix},\; b_2 = \begin{bmatrix}0\\0\end{bmatrix}$$
+An e-commerce company develops a two-layer neural network to classify product reviews as Positive or Negative. The network receives two numerical features and generates two output probabilities.
+
+The input vector is $x = [1, 2]$.
+
+The first layer has two neurons with:
+$$W_1 = \begin{bmatrix}0.5 & -1\\ 1 & 0.5\end{bmatrix}, \qquad b_1 = [0,\ 0.5]$$
+
+The second layer has:
+$$W_2 = \begin{bmatrix}0.2 & -0.4\\ 0.1 & 0.3\end{bmatrix}, \qquad b_2 = [0,\ 0]$$
 
 ---
 
-## a) Forward propagation
+## a) Explain Forward Propagation and describe how input features pass through the hidden and output layers to generate a prediction.
+
+**Answer:**
 
 **Forward propagation** is the process of passing the input **forward, layer by layer**, from the input layer to the output layer to produce a prediction. No weights change during this pass.
 
@@ -28,7 +36,9 @@ $$x \xrightarrow{\;W_1x + b_1\;} z_1 \xrightarrow{\text{ReLU}} a_1 \xrightarrow{
 
 ---
 
-## b) Hidden layer
+## b) Calculate the hidden-layer output using $z_1 = W_1x + b_1$. Apply ReLU and determine the final hidden-layer activation vector.
+
+**Answer:**
 
 $$z_1 = W_1x + b_1 =
 \begin{bmatrix}0.5(1) + (-1)(2)\\ 1(1) + 0.5(2)\end{bmatrix} + \begin{bmatrix}0\\0.5\end{bmatrix}
@@ -43,7 +53,9 @@ Hidden neuron 1 is **switched off** (negative input), and neuron 2 passes 2.5.
 
 ---
 
-## c) Output layer, Softmax and the prediction
+## c) Calculate the output-layer values using $z_2 = W_2a_1 + b_2$. The Softmax output is given as $P = [0.148,\ 0.852]$. Determine the predicted class and explain how Softmax converts output scores into probabilities.
+
+**Answer:**
 
 $$z_2 = W_2a_1 + b_2 =
 \begin{bmatrix}0.2(0) + (-0.4)(2.5)\\ 0.1(0) + 0.3(2.5)\end{bmatrix} + \begin{bmatrix}0\\0\end{bmatrix}

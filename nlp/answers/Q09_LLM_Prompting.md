@@ -1,11 +1,18 @@
 # Question 9 — LLMs, Autoregressive Decoding and Prompting
 
-**Prompt 1:** "Explain Artificial Intelligence."
-**Prompt 2:** "You are an experienced Computer Science teacher. Explain Artificial Intelligence in simple Bengali with three real-life examples."
+## Question
+
+A university wants to develop an AI assistant that can answer students' academic questions. The system uses an LLM to understand questions and generate human-like responses.
+
+A student asks the AI assistant: **"Explain Artificial Intelligence."**
+
+The system receives another prompt: **"You are an experienced Computer Science teacher. Explain Artificial Intelligence in simple Bengali with three real-life examples."**
 
 ---
 
-## a) Large Language Models
+## a) Explain Large Language Models (LLMs). Describe how an LLM learns language patterns from large amounts of text and generates human-like responses.
+
+**Answer:**
 
 A **Large Language Model (LLM)** is a very large neural network, usually a **decoder-only Transformer** (e.g. GPT, LLaMA, Gemini, Claude), with **billions of parameters**. It is trained on **huge text corpora** (books, the web, code) to understand and generate natural language.
 
@@ -23,7 +30,9 @@ $$\mathcal{L} = -\sum_t \log P(w_t \mid w_1, \dots, w_{t-1})$$
 
 ---
 
-## b) Autoregressive decoding
+## b) Explain Autoregressive Decoding. Using the sentence \"The capital of Bangladesh is Dhaka\", describe how an LLM generates text by predicting one Token at a time.
+
+**Answer:**
 
 **Autoregressive** means each new token is generated **conditioned on all previously generated tokens**. The output is fed back as input, one token at a time:
 
@@ -52,7 +61,9 @@ $$P(w_1, \dots, w_n) = \prod_{t=1}^{n} P(w_t \mid w_1, \dots, w_{t-1})$$
 
 ---
 
-## c) Prompting techniques
+## c) Differentiate between Zero-shot, One-shot, Few-shot, Role-based and Step-by-step Prompting. Identify which prompting technique is demonstrated in the second prompt and justify your answer.
+
+**Answer:**
 
 | Technique | Definition | Example |
 |---|---|---|

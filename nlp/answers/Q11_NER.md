@@ -1,10 +1,18 @@
 # Question 11 — Named Entity Recognition (NER) for Hospital Records
 
-**Sentence:** "The patient was referred by Dr. Rahman to Green Valley Hospital in Dhaka on 12 March 2026."
+## Question
+
+A hospital wants to develop an NLP-based information extraction system to automatically identify important information from patient records, medical reports and hospital documents. The system uses Named Entity Recognition (NER) to identify entities such as Person Names, Organization Names, Locations and Dates.
+
+Consider the following sentence extracted from a hospital report:
+
+**"The patient was referred by Dr. Rahman to Green Valley Hospital in Dhaka on 12 March 2026."**
 
 ---
 
-## a) NER and how it helps extract information
+## a) Explain Named Entity Recognition (NER) and describe how it helps automatically extract meaningful information from unstructured medical documents. Identify four possible entity categories used in NER.
+
+**Answer:**
 
 **Named Entity Recognition (NER)** is an NLP **sequence-labelling** task. It **locates** spans of text that name real-world things and **classifies** them into predefined categories. It is a core step of **information extraction**: it turns free text into structured data.
 
@@ -31,7 +39,9 @@
 
 ---
 
-## b) BIO tagging
+## b) Identify and classify the named entities in the given sentence using the BIO tagging scheme (B-Beginning, I-Inside and O-Outside). Present your answer in a table showing each word and its corresponding BIO tag.
+
+**Answer:**
 
 **Scheme:** **B-X** = first token of entity X, **I-X** = a following token inside the same entity, **O** = outside any entity.
 
@@ -68,7 +78,9 @@
 
 ---
 
-## c) NER vs POS tagging, and why NER suits a hospital system
+## c) Explain the difference between Named Entity Recognition and Part-of-Speech (POS) Tagging. Why is NER useful for developing an automated hospital information extraction system?
+
+**Answer:**
 
 | Aspect | POS tagging | NER |
 |---|---|---|

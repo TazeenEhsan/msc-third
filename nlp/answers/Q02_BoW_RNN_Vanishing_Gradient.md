@@ -1,10 +1,14 @@
 # Question 2 — Bag of Words vs RNN, and the Vanishing Gradient
 
-**Sentences:** S1 = "The rider called the customer." and S2 = "The customer called the rider."
+## Question
+
+Consider the two sentences: **"The rider called the customer."** and **"The customer called the rider."** Both sentences contain the same words, but their meanings are different.
 
 ---
 
-## a) Why BoW fails, and how an RNN processes a sequence
+## a) Explain why the Bag of Words representation cannot adequately distinguish the meanings of these two sentences. Describe how an RNN processes a sequence of words using its hidden state.
+
+**Answer:**
 
 ### Why Bag of Words cannot tell them apart
 BoW represents a sentence only by **word counts** and **ignores word order**.
@@ -36,7 +40,9 @@ Because $h_t$ depends on the **order** in which words arrive, "rider … custome
 
 ---
 
-## b) The Vanishing Gradient Problem
+## b) Explain the Vanishing Gradient Problem in RNNs. Why does it make learning long-term dependencies difficult, and how can this limitation affect text classification?
+
+**Answer:**
 
 **What it is:** during training (Backpropagation Through Time), the gradient that reaches an early time step is a **product of many derivatives**, one for each step:
 

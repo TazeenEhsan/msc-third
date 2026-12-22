@@ -1,12 +1,22 @@
 # Question 7 — BLEU Score Evaluation
 
-**Reference:** "The delivery rider reached the shop late." ($r = 7$)
-**Candidate:** "The rider reached the shop." ($c = 5$)
-**Given:** $p_1 = 1.0,\; p_2 = 0.75$
+## Question
+
+A company develops an automatic translation system. Management wants to evaluate the quality of generated sentences by comparing them with human-written reference translations.
+
+- **Reference:** "The delivery rider reached the shop late."
+- **Candidate:** "The rider reached the shop."
+
+Given: reference length $r = 7$, candidate length $c = 5$, unigram precision $p_1 = 1.0$, bigram precision $p_2 = 0.75$.
+
+Use the following formulas:
+$$BP = e^{(1 - r/c)} \qquad \text{BLEU-2} = BP \times \sqrt{p_1 \times p_2}$$
 
 ---
 
-## a) What BLEU is, and why accuracy is not suitable
+## a) Explain BLEU (Bilingual Evaluation Understudy) and why Accuracy alone is not suitable for evaluating generated sentences.
+
+**Answer:**
 
 **BLEU (Bilingual Evaluation Understudy)** is an automatic metric for generated text (machine translation, summarisation). It measures **how many n-grams of the candidate also appear in human reference translation(s)**, then penalises outputs that are too short:
 
@@ -26,7 +36,9 @@ BLEU gives **graded, order-aware partial credit** that correlates reasonably wel
 
 ---
 
-## b) Brevity penalty and BLEU-2
+## b) Calculate the Brevity Penalty (BP) and BLEU-2 score using the given information.
+
+**Answer:**
 
 ![BLEU n-gram matching](images/q7_bleu.png)
 
@@ -46,7 +58,9 @@ $$\text{BLEU-2} = BP \times \sqrt{p_1 \times p_2} = 0.6703 \times \sqrt{1.0 \tim
 
 ---
 
-## c) Interpretation, and how modified precision and clipping work
+## c) Interpret the calculated BLEU-2 score. Explain how Modified N-gram Precision and Clipping help prevent artificially high evaluation scores.
+
+**Answer:**
 
 **Interpreting BLEU-2 = 0.58 (58%):**
 - The candidate has **perfect word choice** ($p_1 = 1.0$): every word it uses is correct.

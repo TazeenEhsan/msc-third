@@ -2,6 +2,8 @@
 
 Source: [Question Bank PDF](../Question_Bank–_Natural_Language_Processing_CSE432,_Fall_2026.pdf)
 
+> **Short exam-ready versions:** [short/](short/README.md)
+>
 > Open any file in **VS Code Markdown Preview** (`Ctrl+Shift+V`) to see the formulas and images rendered.
 
 | # | Topic | File |

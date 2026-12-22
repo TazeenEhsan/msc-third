@@ -1,17 +1,27 @@
 # Question 12 — Naive Bayes Complaint Classification
 
-**Complaint:** "My account is blocked today."
+## Question
+
+A telecommunications company receives thousands of customer complaints daily. The company wants to develop an NLP-based system to automatically classify incoming complaints as either Urgent or General so that critical customer issues can be handled quickly.
+
+A customer submits the following complaint: **"My account is blocked today."**
+
+The company has developed a Naive Bayes classification model using the following probabilities:
 
 | Probability | Urgent | General |
 |---|---|---|
-| Prior P(C) | 0.40 | 0.60 |
-| P(account \| C) | 0.70 | 0.50 |
-| P(blocked \| C) | 0.80 | 0.10 |
-| P(today \| C) | 0.60 | 0.20 |
+| Prior Probability | 0.40 | 0.60 |
+| P(account \| Class) | 0.70 | 0.50 |
+| P(blocked \| Class) | 0.80 | 0.10 |
+| P(today \| Class) | 0.60 | 0.20 |
+
+Assume that the words are conditionally independent given the class.
 
 ---
 
-## a) The Naive Bayes algorithm, and Bayes' theorem in text classification
+## a) Explain the Naive Bayes classification algorithm and describe how Bayes' Theorem is applied in NLP-based text classification.
+
+**Answer:**
 
 **Naive Bayes** is a **probabilistic, supervised** classifier. It assigns a document to the class with the **highest posterior probability**, using **Bayes' theorem** with the "naive" assumption that words are **conditionally independent** given the class.
 
@@ -36,7 +46,9 @@ $$P(C) = \frac{N_C}{N_{docs}}, \qquad P(w \mid C) = \frac{\text{count}(w, C) + 1
 
 ---
 
-## b) Calculation
+## b) Calculate the unnormalized posterior probability scores for both Urgent and General classes using the given probabilities. Determine the predicted class for the customer's complaint. Show your calculation steps.
+
+**Answer:**
 
 Only the words that have probabilities in the model are used: **account, blocked, today**. Stop words "My" and "is" are ignored.
 
@@ -64,7 +76,9 @@ The model is about **95.7% confident** the complaint is Urgent. The decisive wor
 
 ---
 
-## c) The conditional independence assumption, advantages and limitation
+## c) Explain the conditional independence assumption of Naive Bayes. Mention two advantages and one limitation of using Naive Bayes for large-scale text classification.
+
+**Answer:**
 
 **Conditional independence assumption:** given the class, the occurrence of each word is assumed **independent of every other word**:
 

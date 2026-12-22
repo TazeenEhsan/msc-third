@@ -1,10 +1,23 @@
 # Question 5 — Backpropagation and Gradient Descent
 
-**Given:** $x = 2,\; w = 0.5,\; y = 3,\; lr = 0.1,\; a = wx,\; L = (a - y)^2$
+## Question
+
+A company develops a neural network to classify customer feedback. During training, the model makes incorrect predictions. The data scientist wants to reduce the prediction error by updating the network weights.
+
+Consider a simple neuron:
+
+- Input $x = 2$
+- Initial weight $w = 0.5$
+- Target output $y = 3$
+- Learning rate $lr = 0.1$
+
+The predicted output is $a = wx$. The Loss Function is $L = (a - y)^2$.
 
 ---
 
-## a) Backpropagation and its major steps
+## a) Explain Backpropagation and describe its major steps, including Loss Calculation, Output Gradient, Hidden Gradient, Weight Gradient and Gradient Descent.
+
+**Answer:**
 
 **Backpropagation** is the algorithm that computes how much **each weight contributed to the error**. It does this by applying the **chain rule** backward from the loss to every weight. **Gradient descent** then uses those gradients to update the weights so the loss decreases.
 
@@ -21,7 +34,9 @@ Repeat steps 0–5 over many examples and epochs until the loss is minimised.
 
 ---
 
-## b) Initial prediction, loss and gradient
+## b) Calculate the initial prediction and Loss. Then calculate the gradient $\dfrac{\partial L}{\partial w} = \dfrac{\partial L}{\partial a} \times \dfrac{\partial a}{\partial w}$.
+
+**Answer:**
 
 **Prediction:**
 
@@ -43,7 +58,9 @@ The **negative** gradient means that **increasing $w$ decreases the loss**.
 
 ---
 
-## c) Weight update and new loss
+## c) Update the weight using $w_{new} = w_{old} - lr \times gradient$. Calculate the new Loss after updating the weight. Explain how Gradient Descent helps a neural network learn from incorrect predictions.
+
+**Answer:**
 
 $$w_{new} = w_{old} - lr \times \text{gradient} = 0.5 - 0.1 \times (-8) = 0.5 + 0.8 = \boxed{1.3}$$
 

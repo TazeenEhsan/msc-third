@@ -1,10 +1,19 @@
 # Question 6 — Seq2Seq Encoder–Decoder for Bengali → English Translation
 
-**Input:** "ami bhat khai" → **Output:** "i eat rice"
+## Question
+
+A software company wants to develop a translation system that converts Bengali sentences into English. The input and output sentences may contain different numbers of words.
+
+Consider the following translation:
+
+- Input: **"ami bhat khai"**
+- Expected Output: **"i eat rice"**
 
 ---
 
-## a) Encoder–Decoder (Seq2Seq) architecture
+## a) Explain the Encoder–Decoder architecture of a Sequence-to-Sequence (Seq2Seq) model. Describe the roles of Encoder, Context Vector and Decoder.
+
+**Answer:**
 
 A **Seq2Seq** model maps an input sequence to an output sequence of a **possibly different length**. It has two RNNs (usually LSTM or GRU) joined by a context vector.
 
@@ -20,7 +29,9 @@ Because the encoder and decoder run separately, the input length (3 Bengali word
 
 ---
 
-## b) Passing the states in an LSTM Seq2Seq, and why `<sos>` / `<eos>` are needed
+## b) For an LSTM-based Seq2Seq model, explain how the Encoder transfers its final Hidden State and Cell State to the Decoder. Why are special tokens such as `<sos>` (Start of Sequence) and `<eos>` (End of Sequence) used during text generation?
+
+**Answer:**
 
 **State transfer:**
 1. The encoder LSTM processes "ami", "bhat", "khai" and produces the final **hidden state $h_3$** and **cell state $c_3$**.
@@ -39,7 +50,9 @@ Training example: decoder input = `<sos> i eat rice`, target = `i eat rice <eos>
 
 ---
 
-## c) The information bottleneck and how attention fixes it
+## c) Explain the Information Bottleneck Problem in a Seq2Seq model. Why can translation quality decrease when a long input sentence is compressed into a fixed-size Context Vector? Explain how Attention can address this limitation.
+
+**Answer:**
 
 **The problem:** the entire source sentence, whether 3 words or 50, must be squeezed into **one fixed-size context vector** (e.g., 256 numbers).
 

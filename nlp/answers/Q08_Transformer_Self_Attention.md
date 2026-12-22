@@ -1,10 +1,18 @@
 # Question 8 — Transformer and Self-Attention
 
-**Sentence:** "The boy is eating an apple because **he** is hungry." The task is to find what "he" refers to (**coreference**: he → boy).
+## Question
+
+A bank wants to classify customer messages according to their meaning. The messages may contain words whose meanings depend on the surrounding words.
+
+Consider the following sentence: **"The boy is eating an apple because he is hungry."**
+
+The system must identify what the word "he" refers to.
 
 ---
 
-## a) Transformer architecture, and Transformer vs RNN
+## a) Explain the Transformer architecture and differentiate between Transformer and RNN based on sequential processing, parallel processing and long-term dependency handling.
+
+**Answer:**
 
 The **Transformer** ("Attention Is All You Need", 2017) removes recurrence completely and relies **only on attention**.
 
@@ -29,7 +37,9 @@ The **Transformer** ("Attention Is All You Need", 2017) removes recurrence compl
 
 ---
 
-## b) Self-attention, and how it links "he" to "boy"
+## b) Explain Self-Attention and how it helps the model capture contextual relationships between the words \"he\" and \"boy\". Describe the roles of Query (Q), Key (K) and Value (V).
+
+**Answer:**
 
 **Self-attention** lets every word build its representation as a **weighted mix of all words in the same sentence**. The weights depend on how relevant each word is.
 

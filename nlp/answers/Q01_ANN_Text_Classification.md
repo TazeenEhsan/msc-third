@@ -1,10 +1,26 @@
 # Question 1 — ANN for Review Sentiment Classification
 
-**Input:** "The movie was good but the acting was bad." → features `Good = 1, Bad = 1, Not = 0`
+## Question
+
+A movie-review platform wants to classify customer reviews as Positive or Negative using an Artificial Neural Network. The system converts text into numerical features before making predictions.
+
+Consider the following input: **"The movie was good but the acting was bad."**
+
+The system extracts three features:
+
+| Feature | Value |
+|---|---|
+| Good | 1 |
+| Bad | 1 |
+| Not | 0 |
+
+The network has an Input Layer, a Hidden Layer and an Output Layer.
 
 ---
 
-## a) Architecture of an ANN and the role of each layer
+## a) Explain the architecture of an Artificial Neural Network (ANN). Describe the roles of Input Layer, Hidden Layer and Output Layer in text classification.
+
+**Answer:**
 
 An **Artificial Neural Network** is a set of connected neurons arranged in layers. Each neuron computes a weighted sum of its inputs plus a bias, then applies an activation function:
 
@@ -22,9 +38,9 @@ $$a = f\Big(\sum_i w_i x_i + b\Big)$$
 
 ---
 
-## b) Weighted sum and ReLU output
+## b) A neuron receives the inputs $x_1 = 1,\ x_2 = 2$; weights $w_1 = 0.5,\ w_2 = -1$; bias $b = 0.5$. Calculate the weighted sum using $z = w_1x_1 + w_2x_2 + b$. Then calculate the output using the ReLU activation function $\text{ReLU}(z) = \max(0, z)$.
 
-Given $x_1 = 1,\; x_2 = 2,\; w_1 = 0.5,\; w_2 = -1,\; b = 0.5$
+**Answer:**
 
 **Weighted sum:**
 
@@ -40,7 +56,9 @@ $$\text{ReLU}(z) = \max(0, z) = \max(0, -1) = \boxed{0}$$
 
 ---
 
-## c) Why activation functions are needed, and ReLU vs Sigmoid vs Softmax
+## c) Explain why an Activation Function is required in a Neural Network. Differentiate between ReLU, Sigmoid and Softmax with their applications in NLP classification.
+
+**Answer:**
 
 **Why they are needed:** without an activation function every layer is linear ($Wx + b$). A stack of linear layers collapses into **one linear layer**:
 

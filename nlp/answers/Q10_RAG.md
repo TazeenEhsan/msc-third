@@ -1,10 +1,24 @@
 # Question 10 — Retrieval-Augmented Generation (RAG) Chatbot
 
-**Question:** "According to the university examination policy, what happens if a student is absent from an examination?"
+## Question
+
+A university has thousands of PDF documents containing admission policies, examination regulations, course outlines and academic guidelines. The university wants to build an AI chatbot that answers questions using information from these documents.
+
+A student asks: **"According to the university examination policy, what happens if a student is absent from an examination?"**
+
+The proposed RAG system uses:
+
+- Document Chunking
+- Embedding Generation
+- Vector Store (Chroma or FAISS)
+- Retriever
+- LLM Generator
 
 ---
 
-## a) RAG, and traditional LLM chatbot vs RAG chatbot
+## a) Explain Retrieval-Augmented Generation (RAG). Differentiate between a traditional LLM-based chatbot and a RAG-based chatbot in terms of external knowledge access and answer generation.
+
+**Answer:**
 
 **Retrieval-Augmented Generation (RAG)** combines a **retriever** (search over an external knowledge base) with an **LLM generator**. Before answering, the system **retrieves the most relevant passages** from the documents and gives them to the LLM **as context**. The answer is therefore **grounded in real sources**, not only in what the model memorised during training.
 
@@ -23,7 +37,9 @@ For this question a normal LLM would *guess* a general rule. The RAG bot answers
 
 ---
 
-## b) The complete RAG workflow
+## b) Describe the complete RAG workflow, starting from PDF document loading to final answer generation. Explain the roles of Chunking, Embedding Generation, Vector Store, Query Embedding and Retrieval.
+
+**Answer:**
 
 ![RAG pipeline](images/q10_rag_pipeline.png)
 
@@ -47,7 +63,9 @@ For this question a normal LLM would *guess* a general rule. The RAG bot answers
 
 ---
 
-## c) Number of chunks
+## c) Suppose the university uses Fixed-size Chunking with Chunk Size = 500 characters, Chunk Overlap = 50 characters and Document Length = 2,000 characters. Calculate the approximate number of chunks generated, assuming the first chunk starts at the beginning of the document and the final chunk covers the remaining text.
+
+**Answer:**
 
 Given chunk size $S = 500$, overlap $O = 50$, document length $L = 2000$.
 
