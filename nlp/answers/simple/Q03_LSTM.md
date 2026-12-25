@@ -6,7 +6,7 @@
 
 An LSTM model produces these values for one time step: Previous Cell State $c_{t-1} = 0.5$, Forget Gate $f_t = 0.8$, Input Gate $i_t = 0.6$, Candidate Value $g_t = 0.4$, Output Gate $o_t = 0.7$.
 
-Use: $c_t = f_t\,c_{t-1} + i_t\,g_t$ and $h_t = o_t \tanh(c_t)$
+Use: $c_t = f_t c_{t-1} + i_t g_t$ and $h_t = o_t \tanh(c_t)$
 
 ---
 
@@ -30,7 +30,7 @@ It has three gates. Each gate gives a value from **0 (block everything)** to **1
 
 The memory and output are updated by:
 
-$$c_t = f_t\,c_{t-1} + i_t\,g_t \qquad\qquad h_t = o_t\tanh(c_t)$$
+$$c_t = f_t \times c_{t-1} + i_t \times g_t \qquad\qquad h_t = o_t\tanh(c_t)$$
 
 **Diagram:**
 
@@ -62,7 +62,7 @@ $$c_t = f_t\,c_{t-1} + i_t\,g_t \qquad\qquad h_t = o_t\tanh(c_t)$$
 
 **New cell state:**
 
-$$c_t = f_t\,c_{t-1} + i_t\,g_t$$
+$$c_t = f_t \times c_{t-1} + i_t \times g_t$$
 $$c_t = (0.8)(0.5) + (0.6)(0.4) = 0.40 + 0.24 = \mathbf{0.64}$$
 
 **New hidden state:**

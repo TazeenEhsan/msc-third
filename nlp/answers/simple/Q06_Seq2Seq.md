@@ -82,7 +82,7 @@ $$h_0^{decoder} = h_3^{encoder}, \qquad c_0^{decoder} = c_3^{encoder}$$
 2. Softmax changes the scores into attention weights.
 3. The weighted sum gives a **new context vector for that step**:
 
-$$c_t = \sum_j \alpha_{t,j}\, h_j$$
+$$c_t = \sum_j \alpha_{t,j} h_j$$
 
 **Example:** When generating "rice", the decoder focuses on "bhat". When generating "eat", it focuses on "khai".
 

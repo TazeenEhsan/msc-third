@@ -6,9 +6,9 @@
 
 Input vector: $x = [1, 2]$
 
-First layer: $W_1 = \begin{bmatrix}0.5 & -1\\ 1 & 0.5\end{bmatrix},\; b_1 = [0,\ 0.5]$
+First layer: $W_1 = \begin{bmatrix}0.5 & -1 \cr 1 & 0.5\end{bmatrix},\ b_1 = [0,\ 0.5]$
 
-Second layer: $W_2 = \begin{bmatrix}0.2 & -0.4\\ 0.1 & 0.3\end{bmatrix},\; b_2 = [0,\ 0]$
+Second layer: $W_2 = \begin{bmatrix}0.2 & -0.4 \cr 0.1 & 0.3\end{bmatrix},\ b_2 = [0,\ 0]$
 
 ---
 

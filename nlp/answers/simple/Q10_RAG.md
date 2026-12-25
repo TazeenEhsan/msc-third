@@ -68,7 +68,7 @@ PHASE 2:  Question ─▶ Query Embedding ─▶ Retrieval (top-k chunks)
 
 - **Why embeddings?** "Absent from exam" and "missed the test" use different words but have similar vectors, so the search still works.
 - **Why the same embedding model?** The question and chunks can be compared only if they are in the same vector space.
-- Similarity is usually measured with **cosine similarity**: $\text{sim}(q,d) = \dfrac{q \cdot d}{\lVert q\rVert\,\lVert d\rVert}$
+- Similarity is usually measured with **cosine similarity**: $\text{sim}(q,d) = \dfrac{q \cdot d}{\lVert q\rVert \times \lVert d\rVert}$
 
 ---
 

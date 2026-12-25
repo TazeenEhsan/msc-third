@@ -25,7 +25,7 @@ Assume that the words are conditionally independent given the class.
 
 **Bayes' Theorem:**
 
-$$P(C \mid d) = \frac{P(d \mid C)\,P(C)}{P(d)}$$
+$$P(C \mid d) = \frac{P(d \mid C) \times P(C)}{P(d)}$$
 
 - $P(C \mid d)$ = **posterior**: probability of the class, given the text
 - $P(d \mid C)$ = **likelihood**: probability of the text in that class
