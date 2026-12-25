@@ -2,24 +2,24 @@
 
 Source: [Question Bank PDF](../Question_Bank–_Natural_Language_Processing_CSE432,_Fall_2026.pdf)
 
-> **Short exam-ready versions:** [short/](short/README.md)
+> **Full answers:** the table below (files in `long/`) | **Short versions:** [short/](short/README.md) | **Simple versions:** [simple/](simple/README.md)
 >
 > Open any file in **VS Code Markdown Preview** (`Ctrl+Shift+V`) to see the formulas and images rendered.
 
 | # | Topic | File |
 |---|---|---|
-| 1 | ANN, ReLU, activation functions | [Q01_ANN_Text_Classification.md](Q01_ANN_Text_Classification.md) |
-| 2 | BoW vs RNN, vanishing gradient | [Q02_BoW_RNN_Vanishing_Gradient.md](Q02_BoW_RNN_Vanishing_Gradient.md) |
-| 3 | LSTM gates, RNN vs LSTM vs GRU | [Q03_LSTM.md](Q03_LSTM.md) |
-| 4 | Forward propagation, Softmax | [Q04_Forward_Propagation.md](Q04_Forward_Propagation.md) |
-| 5 | Backpropagation, gradient descent | [Q05_Backpropagation.md](Q05_Backpropagation.md) |
-| 6 | Seq2Seq, `<sos>`/`<eos>`, bottleneck, attention | [Q06_Seq2Seq_Attention.md](Q06_Seq2Seq_Attention.md) |
-| 7 | BLEU, brevity penalty, clipping | [Q07_BLEU.md](Q07_BLEU.md) |
-| 8 | Transformer, self-attention (Q, K, V) | [Q08_Transformer_Self_Attention.md](Q08_Transformer_Self_Attention.md) |
-| 9 | LLMs, autoregressive decoding, prompting | [Q09_LLM_Prompting.md](Q09_LLM_Prompting.md) |
-| 10 | RAG pipeline, chunk count | [Q10_RAG.md](Q10_RAG.md) |
-| 11 | NER, BIO tagging, NER vs POS | [Q11_NER.md](Q11_NER.md) |
-| 12 | Naive Bayes classification | [Q12_Naive_Bayes.md](Q12_Naive_Bayes.md) |
+| 1 | ANN, ReLU, activation functions | [Q01_ANN_Text_Classification.md](long/Q01_ANN_Text_Classification.md) |
+| 2 | BoW vs RNN, vanishing gradient | [Q02_BoW_RNN_Vanishing_Gradient.md](long/Q02_BoW_RNN_Vanishing_Gradient.md) |
+| 3 | LSTM gates, RNN vs LSTM vs GRU | [Q03_LSTM.md](long/Q03_LSTM.md) |
+| 4 | Forward propagation, Softmax | [Q04_Forward_Propagation.md](long/Q04_Forward_Propagation.md) |
+| 5 | Backpropagation, gradient descent | [Q05_Backpropagation.md](long/Q05_Backpropagation.md) |
+| 6 | Seq2Seq, `<sos>`/`<eos>`, bottleneck, attention | [Q06_Seq2Seq_Attention.md](long/Q06_Seq2Seq_Attention.md) |
+| 7 | BLEU, brevity penalty, clipping | [Q07_BLEU.md](long/Q07_BLEU.md) |
+| 8 | Transformer, self-attention (Q, K, V) | [Q08_Transformer_Self_Attention.md](long/Q08_Transformer_Self_Attention.md) |
+| 9 | LLMs, autoregressive decoding, prompting | [Q09_LLM_Prompting.md](long/Q09_LLM_Prompting.md) |
+| 10 | RAG pipeline, chunk count | [Q10_RAG.md](long/Q10_RAG.md) |
+| 11 | NER, BIO tagging, NER vs POS | [Q11_NER.md](long/Q11_NER.md) |
+| 12 | Naive Bayes classification | [Q12_Naive_Bayes.md](long/Q12_Naive_Bayes.md) |
 
 ---
 

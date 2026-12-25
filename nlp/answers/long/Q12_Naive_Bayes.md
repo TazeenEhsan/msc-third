@@ -70,7 +70,7 @@ $$= 0.30 \times 0.10 \times 0.20 = 0.03 \times 0.20 = \boxed{0.0060}$$
 
 $$P(U \mid d) = \frac{0.1344}{0.1344 + 0.0060} = \frac{0.1344}{0.1404} = 0.957, \qquad P(G \mid d) = \frac{0.0060}{0.1404} = 0.043$$
 
-![Naive Bayes scores](images/q12_naive_bayes.png)
+![Naive Bayes scores](../images/q12_naive_bayes.png)
 
 The model is about **95.7% confident** the complaint is Urgent. The decisive word is "**blocked**": P = 0.80 for Urgent vs 0.10 for General, an 8× ratio. This outweighs General's higher prior (0.60).
 

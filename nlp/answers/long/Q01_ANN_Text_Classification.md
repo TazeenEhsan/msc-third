@@ -26,7 +26,7 @@ An **Artificial Neural Network** is a set of connected neurons arranged in layer
 
 $$a = f\Big(\sum_i w_i x_i + b\Big)$$
 
-![ANN architecture](images/q1_ann_architecture.png)
+![ANN architecture](../images/q1_ann_architecture.png)
 
 | Layer | Role in text classification | In this example |
 |---|---|---|
@@ -50,7 +50,7 @@ $$z = w_1x_1 + w_2x_2 + b = (0.5)(1) + (-1)(2) + 0.5 = 0.5 - 2 + 0.5 = \boxed{-1
 
 $$\text{ReLU}(z) = \max(0, z) = \max(0, -1) = \boxed{0}$$
 
-![Neuron calculation and ReLU](images/q1_neuron_relu.png)
+![Neuron calculation and ReLU](../images/q1_neuron_relu.png)
 
 **Interpretation:** the weighted sum is negative, so ReLU outputs 0 and this neuron is **inactive** for this input. It passes no signal forward.
 
@@ -66,7 +66,7 @@ $$W_2(W_1x + b_1) + b_2 = W'x + b'$$
 
 So a deep network without activations is no better than logistic or linear regression. Activation functions add **non-linearity**, which lets the network learn complex patterns such as negation ("not good"), sarcasm and feature interactions. They also map outputs into useful ranges, such as probabilities.
 
-![Activation functions](images/q1_activations.png)
+![Activation functions](../images/q1_activations.png)
 
 | | **ReLU** | **Sigmoid** | **Softmax** |
 |---|---|---|---|

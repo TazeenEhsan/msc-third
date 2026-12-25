@@ -40,7 +40,7 @@ BLEU gives **graded, order-aware partial credit** that correlates reasonably wel
 
 **Answer:**
 
-![BLEU n-gram matching](images/q7_bleu.png)
+![BLEU n-gram matching](../images/q7_bleu.png)
 
 **Checking the given precisions:**
 - Unigrams in the candidate: The, rider, reached, the, shop → all appear in the reference → $p_1 = 5/5 = 1.0$
@@ -54,7 +54,7 @@ $$BP = e^{(1 - r/c)} = e^{(1 - 7/5)} = e^{-0.4} = \boxed{0.6703}$$
 
 $$\text{BLEU-2} = BP \times \sqrt{p_1 \times p_2} = 0.6703 \times \sqrt{1.0 \times 0.75} = 0.6703 \times 0.8660 = \boxed{0.5805 \approx 0.58}$$
 
-![Brevity penalty curve](images/q7_brevity_penalty.png)
+![Brevity penalty curve](../images/q7_brevity_penalty.png)
 
 ---
 

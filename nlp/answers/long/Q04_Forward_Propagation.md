@@ -32,7 +32,7 @@ $$x \xrightarrow{\ W_1x + b_1\ } z_1 \xrightarrow{\text{ReLU}} a_1 \xrightarrow{
 - **Hidden layer:** transforms the features into a new representation and adds non-linearity (ReLU).
 - **Output layer:** produces one raw score (**logit**) per class. Softmax turns the scores into probabilities, and the largest one is the prediction.
 
-![Forward propagation with values](images/q4_forward_prop.png)
+![Forward propagation with values](../images/q4_forward_prop.png)
 
 ---
 

@@ -17,7 +17,7 @@ Consider the following translation:
 
 A **Seq2Seq** model maps an input sequence to an output sequence of a **possibly different length**. It has two RNNs (usually LSTM or GRU) joined by a context vector.
 
-![Seq2Seq encoder-decoder](images/q6_seq2seq.png)
+![Seq2Seq encoder-decoder](../images/q6_seq2seq.png)
 
 | Component | Role |
 |---|---|
@@ -70,6 +70,6 @@ $$e_{t,j} = \text{score}(s_{t-1}, h_j), \qquad \alpha_{t,j} = \text{softmax}_j(e
 - $\alpha_{t,j}$ = how much output step $t$ should **focus on** input word $j$.
 - When generating "rice", the model attends mostly to "bhat"; when generating "eat", it attends mostly to "khai" (this handles reordering between SOV and SVO word order).
 
-![Attention weights](images/q6_attention.png)
+![Attention weights](../images/q6_attention.png)
 
 **Benefits:** no single bottleneck vector, much better performance on long sentences, learned soft **alignment** between source and target words, and interpretable attention maps. This idea led directly to the **Transformer** (Q8).

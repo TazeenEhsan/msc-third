@@ -73,7 +73,7 @@ $$a_{new} = 1.3 \times 2 = 2.6, \qquad L_{new} = (2.6 - 3)^2 = (-0.4)^2 = \boxed
 | Before | 0.5 | 1.0 | **4.00** |
 | After 1 step | 1.3 | 2.6 | **0.16** (96% reduction) |
 
-![Gradient descent on loss curve](images/q5_gradient_descent.png)
+![Gradient descent on loss curve](../images/q5_gradient_descent.png)
 
 *(The optimum is $w = 1.5$, where $a = 3 = y$ and $L = 0$. Further steps would move $w$ toward 1.5.)*
 

@@ -51,7 +51,7 @@ $$P(w_1, \dots, w_n) = \prod_{t=1}^{n} P(w_t \mid w_1, \dots, w_{t-1})$$
 | 7 | The capital of Bangladesh is Dhaka | `.` |
 | 8 | The capital of Bangladesh is Dhaka . | `<eos>`, so **stop** |
 
-![Autoregressive decoding](images/q9_autoregressive.png)
+![Autoregressive decoding](../images/q9_autoregressive.png)
 
 **Key points:**
 - Generation is **left to right and one token at a time**. The model cannot "go back" to change earlier tokens.

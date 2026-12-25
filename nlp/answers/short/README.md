@@ -1,6 +1,6 @@
 # NLP CSE432: Short Answers
 
-Exam-ready short versions. The full answers are in [../](../README.md).
+Exam-ready short versions. The full answers are in [../long/](../README.md).
 
 | Q | Topic | Key answer |
 |---|---|---|

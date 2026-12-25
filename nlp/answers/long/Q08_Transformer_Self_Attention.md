@@ -16,7 +16,7 @@ The system must identify what the word "he" refers to.
 
 The **Transformer** ("Attention Is All You Need", 2017) removes recurrence completely and relies **only on attention**.
 
-![Transformer encoder block](images/q8_transformer.png)
+![Transformer encoder block](../images/q8_transformer.png)
 
 **Main components:**
 1. **Input embedding:** each token becomes a dense vector.
@@ -61,7 +61,7 @@ $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^{\top}}{\sqrt{d_k}}\r
 3. **Softmax** turns the scores into attention weights that sum to 1.
 4. **Weighted sum** of the value vectors gives the new contextual representation of "he".
 
-![Self-attention for "he"](images/q8_self_attention.png)
+![Self-attention for "he"](../images/q8_self_attention.png)
 
 **Why "he" connects to "boy":**
 - During training the model learns $W_Q$ and $W_K$ so that the **query of a pronoun** ("I need a singular, male, animate noun") matches the **key of "boy"** (singular, male, animate) strongly. "Apple" is inanimate and does not match, and "hungry" is an adjective.

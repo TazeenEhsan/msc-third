@@ -29,7 +29,7 @@ An RNN reads words **one at a time, left to right** and keeps a **hidden state**
 
 $$h_t = \tanh(W_{xh} x_t + W_{hh} h_{t-1} + b_h), \qquad y = \text{softmax}(W_{hy} h_T + b_y)$$
 
-![RNN unrolled vs BoW](images/q2_rnn_vs_bow.png)
+![RNN unrolled vs BoW](../images/q2_rnn_vs_bow.png)
 
 1. Start with $h_0 = \mathbf{0}$.
 2. At each step $t$, combine the current word embedding $x_t$ with the previous memory $h_{t-1}$ to get $h_t$.
@@ -50,7 +50,7 @@ $$\frac{\partial L}{\partial h_1} = \frac{\partial L}{\partial h_T}\prod_{t=2}^{
 
 Since $\tanh'(\cdot) \le 1$ and the weights are often $< 1$, each factor is $< 1$. The product **shrinks exponentially**. For example, $0.5^{20} \approx 10^{-6}$.
 
-![Vanishing gradient](images/q2_vanishing_gradient.png)
+![Vanishing gradient](../images/q2_vanishing_gradient.png)
 
 **Why long-term dependencies become hard to learn:**
 - Words far from the output get an almost **zero gradient**, so their weights barely update.

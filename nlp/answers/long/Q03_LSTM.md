@@ -43,7 +43,7 @@ $$
 | **Input gate $i_t$** | Decides **how much new information** (candidate $g_t$) to write into memory. |
 | **Output gate $o_t$** | Decides **how much of the memory to expose** as the hidden state / output $h_t$. |
 
-![LSTM cell with values](images/q3_lstm_cell.png)
+![LSTM cell with values](../images/q3_lstm_cell.png)
 
 ---
 

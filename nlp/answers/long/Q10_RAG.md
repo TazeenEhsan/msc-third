@@ -41,7 +41,7 @@ For this question a normal LLM would *guess* a general rule. The RAG bot answers
 
 **Answer:**
 
-![RAG pipeline](images/q10_rag_pipeline.png)
+![RAG pipeline](../images/q10_rag_pipeline.png)
 
 ### Phase 1: Indexing (offline, done once)
 1. **Document loading:** a PDF loader (e.g. PyPDFLoader) extracts text and metadata (file name, page) from the thousands of PDFs.
@@ -87,6 +87,6 @@ $$N = \left\lceil \frac{L - O}{S - O} \right\rceil = \left\lceil \frac{2000 - 50
 | C4 | 1350 | 1850 | 500 |
 | C5 | 1800 | 2000 | 200 (remaining text) |
 
-![Chunking diagram](images/q10_chunking.png)
+![Chunking diagram](../images/q10_chunking.png)
 
 Four full chunks cover up to character 1850. The remaining 150 characters (1850–2000) need a **fifth, partial chunk**, so the answer is **≈ 5 chunks**.
