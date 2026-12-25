@@ -53,7 +53,7 @@ $$Q = XW_Q, \quad K = XW_K, \quad V = XW_V$$
 | **Key (K)** | What each word **offers** for matching | The title or index of a document |
 | **Value (V)** | The actual **information** passed on once a match is found | The document content |
 
-$$\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V$$
+$$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V$$
 
 **Step by step for the word "he":**
 1. **Score:** take the dot product of $Q_{he}$ with the key of every word: $Q_{he}\cdot K_{The}, Q_{he}\cdot K_{boy}, \dots, Q_{he}\cdot K_{hungry}$.

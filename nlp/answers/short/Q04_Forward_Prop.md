@@ -7,10 +7,10 @@ An e-commerce company develops a two-layer neural network to classify product re
 The input vector is $x = [1, 2]$.
 
 The first layer has two neurons with:
-$$W_1 = \begin{bmatrix}0.5 & -1\\ 1 & 0.5\end{bmatrix}, \qquad b_1 = [0,\ 0.5]$$
+$$W_1 = \begin{bmatrix}0.5 & -1 \cr 1 & 0.5\end{bmatrix}, \qquad b_1 = [0,\ 0.5]$$
 
 The second layer has:
-$$W_2 = \begin{bmatrix}0.2 & -0.4\\ 0.1 & 0.3\end{bmatrix}, \qquad b_2 = [0,\ 0]$$
+$$W_2 = \begin{bmatrix}0.2 & -0.4 \cr 0.1 & 0.3\end{bmatrix}, \qquad b_2 = [0,\ 0]$$
 
 ---
 
@@ -25,13 +25,13 @@ $$x \to z_1 = W_1x + b_1 \xrightarrow{\text{ReLU}} a_1 \to z_2 = W_2a_1 + b_2 \x
 
 **Answer:**
 
-$$z_1 = \begin{bmatrix}0.5(1) - 1(2) + 0\\ 1(1) + 0.5(2) + 0.5\end{bmatrix} = \begin{bmatrix}-1.5\\ 2.5\end{bmatrix} \xrightarrow{\text{ReLU}} a_1 = \boxed{\begin{bmatrix}0\\ 2.5\end{bmatrix}}$$
+$$z_1 = \begin{bmatrix}0.5(1) - 1(2) + 0 \cr 1(1) + 0.5(2) + 0.5\end{bmatrix} = \begin{bmatrix}-1.5 \cr 2.5\end{bmatrix} \xrightarrow{\text{ReLU}} a_1 = \boxed{\begin{bmatrix}0 \cr 2.5\end{bmatrix}}$$
 
 ## c) Calculate the output-layer values using $z_2 = W_2a_1 + b_2$. The Softmax output is given as $P = [0.148,\ 0.852]$. Determine the predicted class and explain how Softmax converts output scores into probabilities.
 
 **Answer:**
 
-$$z_2 = \begin{bmatrix}0.2(0) - 0.4(2.5)\\ 0.1(0) + 0.3(2.5)\end{bmatrix} = \boxed{\begin{bmatrix}-1.0\\ 0.75\end{bmatrix}}, \quad P = [0.148, 0.852]$$
+$$z_2 = \begin{bmatrix}0.2(0) - 0.4(2.5) \cr 0.1(0) + 0.3(2.5)\end{bmatrix} = \boxed{\begin{bmatrix}-1.0 \cr 0.75\end{bmatrix}}, \quad P = [0.148, 0.852]$$
 
 **Prediction: Class 2** (85.2%), which is **Negative** if the order is [Positive, Negative].
 

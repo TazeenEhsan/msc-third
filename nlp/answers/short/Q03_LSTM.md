@@ -12,7 +12,7 @@ An LSTM model produces the following values for one time step:
 - Candidate Value $g_t = 0.4$
 - Output Gate $o_t = 0.7$
 
-Use: $\quad c_t = f_t\,c_{t-1} + i_t\,g_t \qquad h_t = o_t \tanh(c_t)$
+Use: $\quad c_t = f_t c_{t-1} + i_t g_t \qquad h_t = o_t \tanh(c_t)$
 
 ---
 

@@ -7,10 +7,10 @@ An e-commerce company develops a two-layer neural network to classify product re
 The input vector is $x = [1, 2]$.
 
 The first layer has two neurons with:
-$$W_1 = \begin{bmatrix}0.5 & -1\\ 1 & 0.5\end{bmatrix}, \qquad b_1 = [0,\ 0.5]$$
+$$W_1 = \begin{bmatrix}0.5 & -1 \cr 1 & 0.5\end{bmatrix}, \qquad b_1 = [0,\ 0.5]$$
 
 The second layer has:
-$$W_2 = \begin{bmatrix}0.2 & -0.4\\ 0.1 & 0.3\end{bmatrix}, \qquad b_2 = [0,\ 0]$$
+$$W_2 = \begin{bmatrix}0.2 & -0.4 \cr 0.1 & 0.3\end{bmatrix}, \qquad b_2 = [0,\ 0]$$
 
 ---
 
@@ -26,7 +26,7 @@ At each layer:
 
 For this network:
 
-$$x \xrightarrow{\;W_1x + b_1\;} z_1 \xrightarrow{\text{ReLU}} a_1 \xrightarrow{\;W_2a_1 + b_2\;} z_2 \xrightarrow{\text{Softmax}} P \xrightarrow{\arg\max} \text{class}$$
+$$x \xrightarrow{\ W_1x + b_1\ } z_1 \xrightarrow{\text{ReLU}} a_1 \xrightarrow{\ W_2a_1 + b_2\ } z_2 \xrightarrow{\text{Softmax}} P \xrightarrow{\arg\max} \text{class}$$
 
 - **Input layer:** holds the two numerical review features.
 - **Hidden layer:** transforms the features into a new representation and adds non-linearity (ReLU).
@@ -41,13 +41,13 @@ $$x \xrightarrow{\;W_1x + b_1\;} z_1 \xrightarrow{\text{ReLU}} a_1 \xrightarrow{
 **Answer:**
 
 $$z_1 = W_1x + b_1 =
-\begin{bmatrix}0.5(1) + (-1)(2)\\ 1(1) + 0.5(2)\end{bmatrix} + \begin{bmatrix}0\\0.5\end{bmatrix}
-= \begin{bmatrix}0.5 - 2 + 0\\ 1 + 1 + 0.5\end{bmatrix}
-= \boxed{\begin{bmatrix}-1.5\\ 2.5\end{bmatrix}}$$
+\begin{bmatrix}0.5(1) + (-1)(2) \cr 1(1) + 0.5(2)\end{bmatrix} + \begin{bmatrix}0 \cr 0.5\end{bmatrix}
+= \begin{bmatrix}0.5 - 2 + 0 \cr 1 + 1 + 0.5\end{bmatrix}
+= \boxed{\begin{bmatrix}-1.5 \cr 2.5\end{bmatrix}}$$
 
 Apply ReLU element-wise:
 
-$$a_1 = \text{ReLU}(z_1) = \begin{bmatrix}\max(0, -1.5)\\ \max(0, 2.5)\end{bmatrix} = \boxed{\begin{bmatrix}0\\ 2.5\end{bmatrix}}$$
+$$a_1 = \text{ReLU}(z_1) = \begin{bmatrix}\max(0, -1.5) \cr \max(0, 2.5)\end{bmatrix} = \boxed{\begin{bmatrix}0 \cr 2.5\end{bmatrix}}$$
 
 Hidden neuron 1 is **switched off** (negative input), and neuron 2 passes 2.5.
 
@@ -58,8 +58,8 @@ Hidden neuron 1 is **switched off** (negative input), and neuron 2 passes 2.5.
 **Answer:**
 
 $$z_2 = W_2a_1 + b_2 =
-\begin{bmatrix}0.2(0) + (-0.4)(2.5)\\ 0.1(0) + 0.3(2.5)\end{bmatrix} + \begin{bmatrix}0\\0\end{bmatrix}
-= \boxed{\begin{bmatrix}-1.0\\ 0.75\end{bmatrix}}$$
+\begin{bmatrix}0.2(0) + (-0.4)(2.5) \cr 0.1(0) + 0.3(2.5)\end{bmatrix} + \begin{bmatrix}0 \cr 0\end{bmatrix}
+= \boxed{\begin{bmatrix}-1.0 \cr 0.75\end{bmatrix}}$$
 
 **Softmax (verification):**
 
@@ -67,7 +67,7 @@ $$e^{-1.0} = 0.3679,\quad e^{0.75} = 2.1170,\quad \text{sum} = 2.4849$$
 
 $$P_1 = \frac{0.3679}{2.4849} = 0.148,\qquad P_2 = \frac{2.1170}{2.4849} = 0.852$$
 
-$$P = [0.148,\; 0.852] \;\checkmark$$
+$$P = [0.148,\ 0.852] \ \checkmark$$
 
 **Predicted class = Class 2** (probability 0.852, which is 85.2%).
 If the outputs are ordered **[Positive, Negative]** as listed in the question, the review is classified as **Negative**.

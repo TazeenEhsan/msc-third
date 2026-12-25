@@ -45,11 +45,11 @@ Source: [Question Bank PDF](../Question_Bank–_Natural_Language_Processing_CSE4
 | ReLU / Sigmoid | $\max(0, z)$ / $\dfrac{1}{1+e^{-z}}$ |
 | Softmax | $\dfrac{e^{z_i}}{\sum_j e^{z_j}}$ |
 | RNN | $h_t = \tanh(W_{xh}x_t + W_{hh}h_{t-1} + b)$ |
-| LSTM | $c_t = f_t c_{t-1} + i_t g_t$, $\; h_t = o_t\tanh(c_t)$ |
+| LSTM | $c_t = f_t c_{t-1} + i_t g_t$, $h_t = o_t\tanh(c_t)$ |
 | Gradient descent | $w \leftarrow w - lr\cdot\dfrac{\partial L}{\partial w}$ |
-| MSE gradient | $\dfrac{\partial}{\partial w}(wx - y)^2 = 2(wx - y)\,x$ |
-| Self-attention | $\text{softmax}\!\left(\dfrac{QK^\top}{\sqrt{d_k}}\right)V$ |
-| BLEU | $BP\cdot\exp(\sum w_n\log p_n)$, $\; BP = e^{1 - r/c}$ if $c \le r$, else $1$ |
+| MSE gradient | $\dfrac{\partial}{\partial w}(wx - y)^2 = 2(wx - y) x$ |
+| Self-attention | $\text{softmax}\left(\dfrac{QK^\top}{\sqrt{d_k}}\right)V$ |
+| BLEU | $BP\cdot\exp(\sum w_n\log p_n)$, $BP = e^{1 - r/c}$ if $c \le r$, else $1$ |
 | Naive Bayes | $\hat C = \arg\max_C P(C)\prod_i P(w_i \mid C)$ |
 | Chunk count | $\left\lceil \dfrac{L - O}{S - O} \right\rceil$ |
-| Cosine similarity | $\dfrac{q\cdot d}{\lVert q\rVert\,\lVert d\rVert}$ |
+| Cosine similarity | $\dfrac{q\cdot d}{\lVert q\rVert \times \lVert d\rVert}$ |

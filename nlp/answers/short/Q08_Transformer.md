@@ -26,7 +26,7 @@ The system must identify what the word "he" refers to.
 
 **Answer:**
 
-$$\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
+$$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
 - **Q (Query):** what this word is looking for.
 - **K (Key):** what each word offers for matching.
 - **V (Value):** the information passed on.

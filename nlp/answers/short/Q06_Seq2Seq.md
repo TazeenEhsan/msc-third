@@ -25,7 +25,7 @@ Consider the following translation:
 
 **Answer:**
 
-- The decoder is initialised with the encoder's final states: $h_0^{dec} = h_3^{enc},\; c_0^{dec} = c_3^{enc}$.
+- The decoder is initialised with the encoder's final states: $h_0^{dec} = h_3^{enc},\ c_0^{dec} = c_3^{enc}$.
 - **`<sos>`:** the first decoder input, meaning "start generating".
 - **`<eos>`:** the decoder stops when it predicts this, which allows variable-length output.
 

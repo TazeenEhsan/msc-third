@@ -36,7 +36,7 @@ Because the encoder and decoder run separately, the input length (3 Bengali word
 **State transfer:**
 1. The encoder LSTM processes "ami", "bhat", "khai" and produces the final **hidden state $h_3$** and **cell state $c_3$**.
 2. The encoder's per-step outputs are discarded. Only $(h_3, c_3)$ is kept as the context.
-3. The decoder LSTM is **initialised** with them: $h_0^{dec} = h_3^{enc},\; c_0^{dec} = c_3^{enc}$.
+3. The decoder LSTM is **initialised** with them: $h_0^{dec} = h_3^{enc},\ c_0^{dec} = c_3^{enc}$.
 4. The decoder therefore begins generation already "knowing" the meaning of the source sentence: $h_3$ carries the short-term summary and $c_3$ carries the long-term memory.
 
 **Special tokens:**
@@ -65,7 +65,7 @@ Training example: decoder input = `<sos> i eat rice`, target = `i eat rice <eos>
 **How attention solves it:**
 Instead of using only the final state, the decoder **looks at all encoder hidden states** $h_1, \dots, h_n$ at every step and builds a **new, step-specific context vector**:
 
-$$e_{t,j} = \text{score}(s_{t-1}, h_j), \qquad \alpha_{t,j} = \text{softmax}_j(e_{t,j}), \qquad c_t = \sum_{j} \alpha_{t,j}\,h_j$$
+$$e_{t,j} = \text{score}(s_{t-1}, h_j), \qquad \alpha_{t,j} = \text{softmax}_j(e_{t,j}), \qquad c_t = \sum_{j} \alpha_{t,j} h_j$$
 
 - $\alpha_{t,j}$ = how much output step $t$ should **focus on** input word $j$.
 - When generating "rice", the model attends mostly to "bhat"; when generating "eat", it attends mostly to "khai" (this handles reordering between SOV and SVO word order).

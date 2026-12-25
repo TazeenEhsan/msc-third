@@ -27,7 +27,7 @@ Assume that the words are conditionally independent given the class.
 
 **Bayes' theorem:**
 
-$$P(C \mid d) = \frac{P(d \mid C)\,P(C)}{P(d)}$$
+$$P(C \mid d) = \frac{P(d \mid C) \times P(C)}{P(d)}$$
 
 - $P(C)$: **prior**, how common the class is (fraction of training documents in class C)
 - $P(d \mid C)$: **likelihood**, how likely this text is in class C
@@ -36,7 +36,7 @@ $$P(C \mid d) = \frac{P(d \mid C)\,P(C)}{P(d)}$$
 
 **Applied to text:** represent document $d$ by its words $w_1, \dots, w_n$. With the independence assumption:
 
-$$\hat{C} = \arg\max_{C}\; P(C)\prod_{i=1}^{n} P(w_i \mid C)$$
+$$\hat{C} = \arg\max_{C}\ P(C)\prod_{i=1}^{n} P(w_i \mid C)$$
 
 **Training (counting):**
 
@@ -82,7 +82,7 @@ The model is about **95.7% confident** the complaint is Urgent. The decisive wor
 
 **Conditional independence assumption:** given the class, the occurrence of each word is assumed **independent of every other word**:
 
-$$P(w_1, w_2, \dots, w_n \mid C) = P(w_1 \mid C)\,P(w_2 \mid C)\cdots P(w_n \mid C)$$
+$$P(w_1, w_2, \dots, w_n \mid C) = P(w_1 \mid C) \cdot P(w_2 \mid C)\cdots P(w_n \mid C)$$
 
 This is "naive" because, in real language, words are clearly dependent. "Account" and "blocked" often occur together, and "not good" means the opposite of "good". The assumption is nevertheless what makes the model simple: instead of estimating the probability of every possible word *combination* (impossible), it only needs one probability per word per class.
 

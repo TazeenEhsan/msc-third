@@ -12,7 +12,7 @@ An LSTM model produces the following values for one time step:
 - Candidate Value $g_t = 0.4$
 - Output Gate $o_t = 0.7$
 
-Use: $\quad c_t = f_t\,c_{t-1} + i_t\,g_t \qquad h_t = o_t \tanh(c_t)$
+Use: $\quad c_t = f_t c_{t-1} + i_t g_t \qquad h_t = o_t \tanh(c_t)$
 
 ---
 
@@ -28,11 +28,11 @@ Three **gates** (each a sigmoid, so values lie in 0–1) control the information
 
 $$
 \begin{aligned}
-f_t &= \sigma(W_f[h_{t-1}, x_t] + b_f) && \text{forget gate}\\
-i_t &= \sigma(W_i[h_{t-1}, x_t] + b_i) && \text{input gate}\\
-g_t &= \tanh(W_g[h_{t-1}, x_t] + b_g) && \text{candidate memory}\\
-o_t &= \sigma(W_o[h_{t-1}, x_t] + b_o) && \text{output gate}\\
-c_t &= f_t \odot c_{t-1} + i_t \odot g_t\\
+f_t &= \sigma(W_f[h_{t-1}, x_t] + b_f) && \text{forget gate} \cr
+i_t &= \sigma(W_i[h_{t-1}, x_t] + b_i) && \text{input gate} \cr
+g_t &= \tanh(W_g[h_{t-1}, x_t] + b_g) && \text{candidate memory} \cr
+o_t &= \sigma(W_o[h_{t-1}, x_t] + b_o) && \text{output gate} \cr
+c_t &= f_t \odot c_{t-1} + i_t \odot g_t \cr
 h_t &= o_t \odot \tanh(c_t)
 \end{aligned}
 $$
@@ -53,7 +53,7 @@ $$
 
 **New cell state:**
 
-$$c_t = f_t\,c_{t-1} + i_t\,g_t = (0.8)(0.5) + (0.6)(0.4) = 0.40 + 0.24 = \boxed{0.64}$$
+$$c_t = f_t \times c_{t-1} + i_t \times g_t = (0.8)(0.5) + (0.6)(0.4) = 0.40 + 0.24 = \boxed{0.64}$$
 
 **New hidden state:**
 

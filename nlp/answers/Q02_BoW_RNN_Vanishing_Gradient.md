@@ -27,7 +27,7 @@ Meaning depends on **order and syntax** (who did what to whom), and BoW throws t
 ### How an RNN processes the sequence
 An RNN reads words **one at a time, left to right** and keeps a **hidden state** $h_t$. The hidden state is a memory of everything read so far:
 
-$$h_t = \tanh(W_{xh}\,x_t + W_{hh}\,h_{t-1} + b_h), \qquad y = \text{softmax}(W_{hy}\,h_T + b_y)$$
+$$h_t = \tanh(W_{xh} x_t + W_{hh} h_{t-1} + b_h), \qquad y = \text{softmax}(W_{hy} h_T + b_y)$$
 
 ![RNN unrolled vs BoW](images/q2_rnn_vs_bow.png)
 
@@ -46,7 +46,7 @@ Because $h_t$ depends on the **order** in which words arrive, "rider … custome
 
 **What it is:** during training (Backpropagation Through Time), the gradient that reaches an early time step is a **product of many derivatives**, one for each step:
 
-$$\frac{\partial L}{\partial h_1} = \frac{\partial L}{\partial h_T}\prod_{t=2}^{T}\frac{\partial h_t}{\partial h_{t-1}}, \qquad \frac{\partial h_t}{\partial h_{t-1}} = W_{hh}^{\top}\,\text{diag}\big(\tanh'(\cdot)\big)$$
+$$\frac{\partial L}{\partial h_1} = \frac{\partial L}{\partial h_T}\prod_{t=2}^{T}\frac{\partial h_t}{\partial h_{t-1}}, \qquad \frac{\partial h_t}{\partial h_{t-1}} = W_{hh}^{\top} \text{diag}\big(\tanh'(\cdot)\big)$$
 
 Since $\tanh'(\cdot) \le 1$ and the weights are often $< 1$, each factor is $< 1$. The product **shrinks exponentially**. For example, $0.5^{20} \approx 10^{-6}$.
 

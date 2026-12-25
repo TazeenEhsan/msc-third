@@ -56,7 +56,7 @@ For this question a normal LLM would *guess* a general rule. The RAG bot answers
 5. **Query embedding:** the student's question is embedded with the **same embedding model**, so it lives in the same vector space as the chunks.
    - *Role:* lets the system compare the question and the chunks by meaning.
 6. **Retrieval:** the retriever finds the **top-k most similar chunks** (e.g. k = 3–5) using cosine similarity:
-   $$\text{sim}(q, d) = \frac{q \cdot d}{\|q\|\,\|d\|}$$
+   $$\text{sim}(q, d) = \frac{q \cdot d}{\lVert q\rVert \times \lVert d\rVert}$$
    - *Role:* selects only the relevant policy text (e.g. the "Absence from Examination" clause) out of thousands of pages.
 7. **Prompt augmentation:** the retrieved chunks and the question are combined into a prompt: *"Answer using only the context below. Context: … Question: …"*
 8. **LLM generation:** the LLM reads the context and writes a **grounded, natural-language answer**, optionally citing the source document.

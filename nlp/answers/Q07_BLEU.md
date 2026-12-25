@@ -20,7 +20,7 @@ $$BP = e^{(1 - r/c)} \qquad \text{BLEU-2} = BP \times \sqrt{p_1 \times p_2}$$
 
 **BLEU (Bilingual Evaluation Understudy)** is an automatic metric for generated text (machine translation, summarisation). It measures **how many n-grams of the candidate also appear in human reference translation(s)**, then penalises outputs that are too short:
 
-$$\text{BLEU} = BP \times \exp\Big(\sum_{n=1}^{N} w_n \log p_n\Big) \quad (\text{geometric mean of } p_1 \dots p_N,\; w_n = 1/N)$$
+$$\text{BLEU} = BP \times \exp\Big(\sum_{n=1}^{N} w_n \log p_n\Big) \quad (\text{geometric mean of } p_1 \dots p_N,\ w_n = 1/N)$$
 
 - $p_n$ = **modified (clipped) n-gram precision**
 - $BP$ = **brevity penalty**
@@ -75,7 +75,7 @@ Plain precision can be cheated. Example: reference = "the cat is on the mat", ca
 
 **Clipping:** each candidate n-gram is counted **at most as many times as it appears in the reference**:
 
-$$p_n = \frac{\sum \min\big(\text{Count}_{cand}(\text{ngram}),\; \text{MaxCount}_{ref}(\text{ngram})\big)}{\sum \text{Count}_{cand}(\text{ngram})}$$
+$$p_n = \frac{\sum \min\big(\text{Count}_{cand}(\text{ngram}),\ \text{MaxCount}_{ref}(\text{ngram})\big)}{\sum \text{Count}_{cand}(\text{ngram})}$$
 
 - "the" appears 2 times in the reference, so the clipped count is 2. Modified $p_1 = 2/6 = 0.33$ ✓
 
